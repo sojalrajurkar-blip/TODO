@@ -9,7 +9,7 @@ The TODO domain is a vehicle for learning how an AI agent works internally.
 
 ## Status
 
-Track progress in [`docs/PHASES.md`](docs/PHASES.md). Current phase: **0 (not started)**.
+Track progress in [`docs/PHASES.md`](docs/PHASES.md). Current phase: **0 (complete — ready for Phase 1)**.
 
 ## Documentation
 
@@ -75,12 +75,12 @@ Fill this in at the end of Phase 0 with the installed versions.
 
 | Tool | Version |
 |---|---|
-| Node.js | |
-| Next.js | |
-| TypeScript | |
-| AI SDK (`ai`) | |
-| Drizzle ORM | |
-| PostgreSQL | |
+| Node.js | v24.19.0 |
+| Next.js | 16.5.2 |
+| TypeScript | 6.0.3 |
+| AI SDK (`ai`) | (installed in Phase 2) |
+| Drizzle ORM | 0.45.4 |
+| PostgreSQL | 18.4 |
 
 ## Troubleshooting
 
